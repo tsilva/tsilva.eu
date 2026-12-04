@@ -1,6 +1,7 @@
 ## Secret scanning
 
-GitHub Actions runs the pinned Infisical CLI on new push and pull-request commits.
+The [shared workflow](https://github.com/tsilva/.github/blob/main/.github/workflows/secret-scanning.yml)
+runs the pinned Infisical CLI on new push and pull-request commits.
 No Infisical login or application credentials are required. Findings fail the check;
 the job summary lists locations and rules without matched source or secret values.
 Use **Actions → Secret scanning → Run workflow** for a current-files scan, or enable
