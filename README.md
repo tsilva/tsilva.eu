@@ -6,10 +6,6 @@
   <!-- repo-tagline:end -->
 </p>
 
-<p align="center">
-
-</p>
-
 [CV](https://cv.tsilva.eu) · [GitHub](https://github.com/tsilva) · [Hugging Face](https://huggingface.co/tsilva) · [LinkedIn](https://www.linkedin.com/in/engtiagosilva/) · [X](https://x.com/tiagosilva)
 
 ## License
